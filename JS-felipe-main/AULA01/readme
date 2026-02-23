@@ -1,0 +1,20 @@
+#  Atividade – Variáveis em JavaScript
+
+##  Aluno
+Nome do Aluno: Felipe Santos Silva
+
+##  Turma
+DS I3 SESI
+
+## Objetivo da Atividade
+Compreender como declarar variáveis em JavaScript, utilizar `let` e `const`, atribuir valores e exibir informações no console.
+
+##  Descrição
+Esta atividade contém uma lista de desafios práticos em JavaScript com foco na criação e manipulação de variáveis.
+Foram utilizados conceitos básicos como:
+- Declaração de variáveis
+- Uso de `let` e `const`
+- Alteração de valores
+- Exibição de dados no console com `console.log()`
+
+Todos os desafios foram resolvidos em um único arquivo chamado **script.js**, conforme solicitado pelo professor.
